@@ -1,9 +1,10 @@
 {
- "lastRun": "2026-11-29T06:44:05.841Z",
- "added": 0,
+ "lastRun": "2026-11-29T17:42:37.479Z",
+ "added": 1,
  "priceDrops": 0,
- "total": 59,
+ "total": 60,
  "sources": {
+  "stag": 5,
   "hvimmo": 1,
   "latourpetit": 1,
   "petyt": 14,
@@ -13,7 +14,6 @@
   "abras": 3,
   "innovexpert": 22,
   "easyhome": 1,
-  "stag": 4,
   "marlair": 6,
   "namproperty": 1,
   "gilmont": 2,
@@ -21,12 +21,19 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Relève agences impossible : la lecture des 18 sites a encore été bloquée (autorisation de lecture web restée sans réponse, PROVENANCE_REQUIRED) ; la liste existante est conservée",
   "Cap Sud Namur : site de l’agence introuvable",
-  "ERA (Namur) : site de l’agence introuvable (seul le site du réseau era.be apparaît)",
+  "ERA (Namur) : site de l’agence introuvable",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Meusardennes : annonces illisibles (JavaScript)",
+  "Nam Property : annonces illisibles (JavaScript)",
+  "Trevi Namur : annonces illisibles (JavaScript)",
+  "Century 21 : annonces illisibles (JavaScript)",
+  "Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "We Invest Namur et Latour & Petit : aucune annonce de la région sur la page lue",
+  "Easyhome, Jambes, 99 000 € : vendu selon l’agence (fiche d’un bateau)",
+  "Innov’Expert, Ohey (clos de Maillen 3976, 3975, 3974) : sous option, écartés",
+  "Agences : 26 annonce(s) retenue(s) sur 13 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
