@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-11-29T17:42:37.479Z",
+ "updatedAt": "2026-11-30T06:44:06.599Z",
  "listings": [
   {
    "id": "rw8fuk",
@@ -336,7 +336,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-11-26T06:44:05Z",
+   "lastSeen": "2026-11-30T06:44:06Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": null,
@@ -464,7 +464,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-11-29T17:42:37Z",
+   "lastSeen": "2026-11-30T06:44:06Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",

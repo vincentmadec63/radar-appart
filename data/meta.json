@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-11-29T17:42:37.479Z",
- "added": 1,
+ "lastRun": "2026-11-30T06:44:06.599Z",
+ "added": 0,
  "priceDrops": 0,
  "total": 60,
  "sources": {
@@ -22,18 +22,19 @@
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
   "Cap Sud Namur : site de l’agence introuvable",
-  "ERA (Namur) : site de l’agence introuvable",
+  "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Meusardennes : annonces illisibles (JavaScript)",
-  "Nam Property : annonces illisibles (JavaScript)",
+  "Meusardennes : site inaccessible (robots.txt illisible)",
+  "Nam Property : site inaccessible (erreur serveur)",
   "Trevi Namur : annonces illisibles (JavaScript)",
   "Century 21 : annonces illisibles (JavaScript)",
   "Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "Abras Immobilier : « aucun bien disponible » sur la page lue",
   "We Invest Namur et Latour & Petit : aucune annonce de la région sur la page lue",
-  "Easyhome, Jambes, 99 000 € : vendu selon l’agence (fiche d’un bateau)",
-  "Innov’Expert, Ohey (clos de Maillen 3976, 3975, 3974) : sous option, écartés",
-  "Agences : 26 annonce(s) retenue(s) sur 13 sites lus"
+  "Stag : studio Citadelle 119 000 €, Namur 144 000 € (70 m²) et Profondeville 149 000 € désormais sous option",
+  "HV Immobilier : Jambes 150 000 € et Namur 199 000 € sous option ; Gilmont : duplex 195 000 € sous option",
+  "Agences : 3 annonce(s) retenue(s) sur 15 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
