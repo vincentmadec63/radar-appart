@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-11-30T06:44:06.599Z",
+ "lastRun": "2026-11-30T17:44:33.483Z",
  "added": 0,
  "priceDrops": 0,
  "total": 60,
@@ -25,16 +25,8 @@
   "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Meusardennes : site inaccessible (robots.txt illisible)",
-  "Nam Property : site inaccessible (erreur serveur)",
-  "Trevi Namur : annonces illisibles (JavaScript)",
-  "Century 21 : annonces illisibles (JavaScript)",
-  "Express-Immo Prestige : annonces illisibles (JavaScript)",
-  "Abras Immobilier : « aucun bien disponible » sur la page lue",
-  "We Invest Namur et Latour & Petit : aucune annonce de la région sur la page lue",
-  "Stag : studio Citadelle 119 000 €, Namur 144 000 € (70 m²) et Profondeville 149 000 € désormais sous option",
-  "HV Immobilier : Jambes 150 000 € et Namur 199 000 € sous option ; Gilmont : duplex 195 000 € sous option",
-  "Agences : 3 annonce(s) retenue(s) sur 15 sites lus"
+  "Relève de 18 h : lecture des 18 sites d’agences refusée (autorisation de lecture web non accordée dans la session) ; annonces existantes conservées telles quelles",
+  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
