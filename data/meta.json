@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-01T06:43:12.310Z",
+ "lastRun": "2026-12-01T17:42:06.240Z",
  "added": 0,
  "priceDrops": 0,
  "total": 60,
@@ -25,8 +25,14 @@
   "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Relève de 7 h 40 : lecture des 18 sites d’agences refusée (PROVENANCE_REQUIRED : autorisation de lecture web non accordée dans la session) ; annonces existantes conservées telles quelles",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Meusardennes : annonces illisibles (JavaScript)",
+  "Nam Property : annonces illisibles (JavaScript)",
+  "Trevi Namur : annonces illisibles (JavaScript)",
+  "Century 21 : annonces illisibles (JavaScript)",
+  "Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "Easyhome, Jambes, 99 000 € : vendu selon l’agence (bateau-logement)",
+  "Innov’Expert, Ohey Clos de Maillen (3 lots à 195 000 €) : sous option selon l’agence",
+  "Agences : 29 annonce(s) retenue(s) sur 13 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
