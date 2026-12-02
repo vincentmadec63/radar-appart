@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-02T06:48:48.673Z",
+ "lastRun": "2026-12-02T17:43:05.855Z",
  "added": 0,
  "priceDrops": 0,
  "total": 60,
@@ -21,20 +21,12 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
+  "Sites des agences non lus cette fois : la lecture web (WebFetch) a été refusée faute d'autorisation dans la session programmée",
   "Cap Sud Namur : site de l’agence introuvable",
   "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Meusardennes : annonces illisibles (JavaScript)",
-  "Nam Property : annonces illisibles (JavaScript)",
-  "Trevi Namur : annonces illisibles (JavaScript)",
-  "Century 21 : annonces illisibles (JavaScript)",
-  "Express-Immo Prestige : annonces illisibles (JavaScript)",
-  "Abras Immobilier : aucun appartement en vente sur le site pour l’instant",
-  "Stag, Namur 119 000 €, Namur 144 000 € et Profondeville 149 000 € : sous option selon l’agence",
-  "Gilmont, Namur 195 000 € (duplex 95 m²) : sous option selon l’agence",
-  "Innov’Expert, Ohey Clos de Maillen (lots à 195 000 €) : sous option selon l’agence",
-  "Agences : 3 annonce(s) retenue(s) sur 13 sites lus"
+  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
