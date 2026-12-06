@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-05T17:43:01.118Z",
+ "lastRun": "2026-12-06T06:43:09.855Z",
  "added": 0,
  "priceDrops": 0,
  "total": 60,
@@ -21,7 +21,7 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Sites des agences non lus cette fois : la lecture web (WebFetch) n'a pas été autorisée à temps dans la session programmée (7e relève de suite)",
+  "Sites des agences non lus cette fois : la lecture web (WebFetch) n'a pas été autorisée à temps dans la session programmée (8e relève de suite)",
   "Cap Sud Namur : site de l’agence introuvable",
   "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
