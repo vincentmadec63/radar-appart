@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-07T06:43:28.277Z",
+ "lastRun": "2026-12-07T17:55:31.706Z",
  "added": 0,
  "priceDrops": 0,
  "total": 60,
@@ -21,12 +21,18 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Sites des agences non lus cette fois : la lecture web (WebFetch) n'a pas été autorisée à temps dans la session programmée (10e relève de suite)",
+  "Stag : studio citadelle 119 000 €, appartement traversant 144 000 € (Namur) et appartement 4 ch. Profondeville 149 000 € passés sous option",
+  "Gilmont Immobilier : duplex 2 ch. Namur 195 000 € passé sous option",
+  "Abras Immobilier : aucun appartement à vendre affiché sur le site",
+  "Easyhome : « appartement » Jambes 99 000 € = un bateau, vendu (ignoré)",
+  "Meusardennes : annonces illisibles (JavaScript)",
+  "Nam Property : annonces illisibles (JavaScript)",
+  "Sites non lus cette fois (autorisation WebFetch expirée en cours de relève) : Latour & Petit, Trevi Namur, Innov’Expert, Century 21, Agence Petyt, Express-Immo Prestige, Dubail Immobilier",
   "Cap Sud Namur : site de l’agence introuvable",
   "ERA (Namur) : site de l’agence introuvable (seul le site national era.be apparaît)",
   "ED Immo : site de l’agence introuvable",
   "AD-Immo : site de l’agence introuvable",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Agences : 0 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
