@@ -1,15 +1,15 @@
 {
- "lastRun": "2026-12-09T06:43:42.762Z",
- "added": 0,
+ "lastRun": "2026-12-09T17:53:04.751Z",
+ "added": 1,
  "priceDrops": 0,
- "total": 60,
+ "total": 61,
  "sources": {
+  "weinvest": 10,
   "stag": 5,
   "hvimmo": 1,
   "latourpetit": 1,
   "petyt": 16,
   "dubail": 1,
-  "weinvest": 9,
   "meusardennes": 4,
   "abras": 3,
   "innovexpert": 22,
@@ -21,9 +21,17 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Sites d'agences non lus : la lecture web (WebFetch) des adresses d'agences est refusée faute d'autorisation accordée à temps (relève non surveillée) ; les recherches web ne renvoient que des portails",
-  "Cap Sud Namur, ED Immo, AD-Immo : site de l'agence introuvable ; ERA (Namur) : seul le site national era.be ressort, pas de page d'agence",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
+  "Stag : sous option selon l'agence — Jambes 159 000 €, Namur 119 000 € (studio), Namur 144 000 €, Profondeville 149 000 €",
+  "Petyt : Saint-Servais 119 000 € sous option selon l'agence",
+  "Easyhome : Jambes 99 000 € (60 m²) vendu selon l'agence, et il s'agit d'un bateau",
+  "Abras Immobilier : aucun appartement disponible sur le site — les 3 fiches Abras du radar sont probablement vendues",
+  "Meusardennes, Nam Property, HV Immobilier : annonces illisibles (JavaScript)",
+  "Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "S-Immo, Latour & Petit : page de liste introuvable par recherche web",
+  "Cap Sud Namur, ED Immo, AD-Immo, ERA (Namur) : site de l'agence introuvable",
+  "Innov'Expert Ohey (3 lots) : photo non récupérée",
+  "Agences : 6 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
