@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-09T17:53:04.751Z",
+ "updatedAt": "2026-12-10T06:47:06.927Z",
  "listings": [
   {
    "id": "19cz4qn",
@@ -378,7 +378,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-09T17:53:00Z",
+   "lastSeen": "2026-12-10T06:46:58Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": null,
@@ -510,23 +510,23 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-02T06:48:43Z",
+   "lastSeen": "2026-12-10T06:46:58Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
    "surface": 110,
    "bedrooms": 3,
-   "floor": null,
+   "floor": 3,
    "peb": "B",
    "exterieur": true,
-   "parking": null,
+   "parking": true,
    "ascenseur": null,
    "cave": null,
    "charges": null,
    "photo": "https://www.agencepetyt.be/images/property/4332630.webp?1795062216",
    "agency": "Agence Petyt",
    "publishedAt": null,
-   "extrait": null,
+   "extrait": "Magnifique penthouse 3 chambres situé au 3ème et dernier étage d'une résidence calme et agréable",
    "sale": "vente",
    "street": null,
    "relistedAt": "2026-12-02T06:48:43Z"
@@ -1959,7 +1959,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-09T17:53:00Z",
+   "lastSeen": "2026-12-10T06:46:58Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
