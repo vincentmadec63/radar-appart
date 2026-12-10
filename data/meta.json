@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T06:47:06.927Z",
+ "lastRun": "2026-12-10T17:45:07.634Z",
  "added": 0,
  "priceDrops": 0,
  "total": 61,
@@ -22,18 +22,16 @@
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
   "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
-  "Stag : toujours sous option selon l'agence — Jambes 159 000 €, Namur 119 000 € (studio), Namur 144 000 €, Profondeville 149 000 €",
-  "Gilmont : duplex Namur 195 000 € (95 m²) absent de la liste des biens à vendre — probablement vendu ou retiré",
-  "Pierre Marlair : Jambes 145 000 € et studio Namur 115 000 € absents de la liste — probablement vendus ou retirés",
+  "Stag : toujours sous option — Jambes 159 000 €, Namur 119 000 € (studio), Namur 144 000 €, Profondeville 149 000 €",
+  "Easyhome : Jambes 99 000 € (60 m²) affiché « vendu » sur la fiche et description incohérente (bateau) — non retenu",
+  "Nam Property : Jambes, rue Masuis Jambois, 89 m² 3 ch. sous option",
   "Abras Immobilier : aucun appartement disponible sur le site",
-  "S-Immo : site inaccessible (boucle de redirection http/https)",
-  "Latour & Petit : annonces illisibles (JavaScript)",
-  "Meusardennes, Nam Property, HV Immobilier : annonces illisibles (JavaScript)",
+  "Gilmont, Pierre Marlair, We Invest, Dubail, Innov'Expert : aucun nouvel appartement dans le budget et la zone",
+  "Agence Petyt : penthouse Sorée 199 000 € et studio Namur 115 000 € republiés sous de nouvelles fiches (950, 949) — possibles doublons des fiches 898/813 et 903",
+  "S-Immo, ISEO, Latour & Petit, Meusardennes, HV Immobilier : liste non lisible cette fois",
   "Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
-  "Innov'Expert : page « à vendre » non trouvée par recherche web, seule la page générale lue",
   "Cap Sud Namur, ED Immo, AD-Immo, ERA (Namur) : site de l'agence introuvable",
-  "We Invest : Namur, Quai de l’Écluse 7, 84 m², 199 000 € (weinvest 175149) fusionné par le moteur avec l’annonce Innov’Expert Place Léopold au même prix — adresses différentes, à vérifier",
-  "Agences : 3 annonce(s) retenue(s) sur 11 sites lus"
+  "Agences : 2 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }

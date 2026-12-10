@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T06:47:06.927Z",
+ "updatedAt": "2026-12-10T17:45:07.634Z",
  "listings": [
   {
    "id": "19cz4qn",
@@ -378,10 +378,10 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-10T06:46:58Z",
+   "lastSeen": "2026-12-10T17:45:07Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
-   "postcode": null,
+   "postcode": "5000",
    "surface": 29,
    "bedrooms": 1,
    "floor": 3,
@@ -510,7 +510,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-10T06:46:58Z",
+   "lastSeen": "2026-12-10T17:45:07Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
