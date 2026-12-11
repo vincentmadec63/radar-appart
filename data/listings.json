@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-10T17:45:07.634Z",
+ "updatedAt": "2026-12-11T06:46:19.150Z",
  "listings": [
   {
    "id": "19cz4qn",
@@ -19,7 +19,7 @@
     }
    ],
    "firstSeen": "2026-12-09T17:53:00Z",
-   "lastSeen": "2026-12-09T17:53:00Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Studio meublé, Résidence Inside",
    "commune": "Namur",
    "postcode": "5000",
@@ -95,7 +95,7 @@
     }
    ],
    "firstSeen": "2026-11-26T06:44:05Z",
-   "lastSeen": "2026-12-01T17:42:06Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Studio – Namur (La Plante)",
    "commune": "Namur",
    "postcode": "5000",
@@ -290,7 +290,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-01T17:42:06Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement 1 chambre rénové",
    "commune": "Namur",
    "postcode": "5000",
@@ -328,7 +328,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-01T17:42:06Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement 2 chambres",
    "commune": "Jambes",
    "postcode": null,
@@ -549,7 +549,7 @@
     }
    ],
    "firstSeen": "2026-11-17T06:48:01Z",
-   "lastSeen": "2026-11-26T06:44:05Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement 2 chambres au rez avec terrasses et jardin",
    "commune": "Namur",
    "postcode": "5000",
@@ -777,7 +777,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-11-18T17:45:29Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement lumineux avec garage et cave",
    "commune": "Namur",
    "postcode": "5000",
@@ -819,7 +819,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-01T17:42:06Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement une chambre avec mezzanine, 71 m²",
    "commune": "Andenne",
    "postcode": "5300",
@@ -946,7 +946,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-12-01T17:42:06Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement deux chambres avec terrasse",
    "commune": "Jambes",
    "postcode": "5100",
@@ -1111,7 +1111,7 @@
     }
    ],
    "firstSeen": "2026-11-05T17:48:06Z",
-   "lastSeen": "2026-11-11T17:51:53Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement neuf 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -1149,7 +1149,7 @@
     }
    ],
    "firstSeen": "2026-11-05T06:46:27Z",
-   "lastSeen": "2026-11-18T17:45:29Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement neuf 2 chambres avec terrasse",
    "commune": "Andenne",
    "postcode": "5300",
@@ -1959,7 +1959,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-10T06:46:58Z",
+   "lastSeen": "2026-12-11T06:46:19Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",

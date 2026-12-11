@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-10T17:45:07.634Z",
+ "lastRun": "2026-12-11T06:46:19.150Z",
  "added": 0,
  "priceDrops": 0,
  "total": 61,
@@ -22,16 +22,18 @@
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
   "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
+  "We Invest : Namur, Quai de l'Écluse 7 (84 m², 2 ch.) republié sous une nouvelle fiche à 199 000 € au lieu de 224 000 €",
+  "We Invest 199 000 € (Quai de l'Écluse 7, 84 m²) rattaché par la fusion à la fiche Innov'Expert Place Léopold 2 (82 m², 199 000 €) : rapprochement à vérifier",
   "Stag : toujours sous option — Jambes 159 000 €, Namur 119 000 € (studio), Namur 144 000 €, Profondeville 149 000 €",
-  "Easyhome : Jambes 99 000 € (60 m²) affiché « vendu » sur la fiche et description incohérente (bateau) — non retenu",
-  "Nam Property : Jambes, rue Masuis Jambois, 89 m² 3 ch. sous option",
-  "Abras Immobilier : aucun appartement disponible sur le site",
-  "Gilmont, Pierre Marlair, We Invest, Dubail, Innov'Expert : aucun nouvel appartement dans le budget et la zone",
-  "Agence Petyt : penthouse Sorée 199 000 € et studio Namur 115 000 € republiés sous de nouvelles fiches (950, 949) — possibles doublons des fiches 898/813 et 903",
-  "S-Immo, ISEO, Latour & Petit, Meusardennes, HV Immobilier : liste non lisible cette fois",
+  "HV Immobilier : Jambes 150 000 € (69 m², 2 ch.) et Namur centre 199 000 € (68 m², 2 ch.) sous option",
+  "Easyhome : Jambes 99 000 € (60 m²) non retenu (fiche incohérente, déjà signalée vendue)",
+  "Agence Petyt : penthouse Sorée 199 000 € et studio Namur 115 000 € toujours en double (fiches 950, 949)",
+  "Gilmont, ISEO, Abras, Innov'Expert, Pierre Marlair, Dubail : aucun nouvel appartement dans le budget et la zone",
+  "Meusardennes, Latour & Petit : annonces illisibles (JavaScript)",
+  "S-Immo : liste illisible (redirection https → http en boucle)",
   "Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
   "Cap Sud Namur, ED Immo, AD-Immo, ERA (Namur) : site de l'agence introuvable",
-  "Agences : 2 annonce(s) retenue(s) sur 10 sites lus"
+  "Agences : 11 annonce(s) retenue(s) sur 13 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
