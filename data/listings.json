@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-11T17:49:42.212Z",
+ "updatedAt": "2026-12-12T06:46:26.396Z",
  "listings": [
   {
    "id": "19cz4qn",
@@ -378,7 +378,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-11T17:49:42.187Z",
+   "lastSeen": "2026-12-12T06:46:13Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -510,7 +510,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-11T17:49:42.187Z",
+   "lastSeen": "2026-12-12T06:46:13Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
@@ -1101,17 +1101,25 @@
     {
      "name": "namproperty",
      "url": "https://www.namproperty.be/fr/bien/a-vendre/appartement/5000-namur/7861331"
+    },
+    {
+     "name": "namproperty",
+     "url": "https://www.namproperty.be/fr/bien/a-vendre/appartement/5000-namur/7977475"
     }
    ],
-   "price": 200000,
+   "price": 198000,
    "priceHistory": [
     {
      "d": "2026-11-05T17:48:06Z",
      "p": 200000
+    },
+    {
+     "d": "2026-12-12T06:46:13Z",
+     "p": 198000
     }
    ],
    "firstSeen": "2026-11-05T17:48:06Z",
-   "lastSeen": "2026-12-11T06:46:19Z",
+   "lastSeen": "2026-12-12T06:46:13Z",
    "title": "Appartement neuf 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -1122,14 +1130,15 @@
    "exterieur": true,
    "parking": null,
    "ascenseur": true,
-   "cave": null,
+   "cave": true,
    "charges": null,
    "photo": "https://r2.storagewhise.eu/namproperty/Pictures/7861331/640/09462b8231d344999d653af8a43f007a.png",
    "agency": "Nam Property",
    "publishedAt": null,
    "extrait": "Appartement neuf 1 chambre, niché dans une petite copropriété moderne de seulement six logements (prix hors TVA).",
    "sale": "vente",
-   "street": null
+   "street": null,
+   "relistedAt": "2026-12-12T06:46:13Z"
   },
   {
    "id": "kgpoug",
@@ -1959,7 +1968,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-11T17:49:42.187Z",
+   "lastSeen": "2026-12-12T06:46:13Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",

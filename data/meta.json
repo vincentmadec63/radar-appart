@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-11T17:49:42.212Z",
+ "lastRun": "2026-12-12T06:46:26.396Z",
  "added": 0,
- "priceDrops": 0,
+ "priceDrops": 1,
  "total": 61,
  "sources": {
   "weinvest": 10,
@@ -15,25 +15,28 @@
   "innovexpert": 22,
   "easyhome": 1,
   "marlair": 6,
-  "namproperty": 1,
+  "namproperty": 2,
   "gilmont": 2,
   "simmo": 4
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web, fiches de détail non relues",
-  "Stag : nouvel appartement Namur 349 000 € (98 m², 2 ch.) hors budget ; toujours sous option — Jambes 159 000 €, Namur 119 000 € (studio), Namur 144 000 €, Profondeville 149 000 €",
-  "Innov'Expert : nouveaux Profondeville 250 000 € (86 m²) et Namur rue Delvaux 480 000 € hors budget ; Ohey Clos de Maillen en 4 fiches (3974 à 3977)",
-  "Agence Petyt : Jambes 275 000 € sous option, Auvelais 259 000 € et 265 000 € hors budget",
-  "HV Immobilier : Jambes 150 000 € (69 m², 2 ch.) et Namur centre 199 000 € (68 m², 2 ch.) toujours sous option",
-  "Abras : page appartements vide (« aucun bien disponible ») — fiches existantes conservées, à vérifier",
-  "Gilmont, Dubail : aucun nouvel appartement dans le budget et la zone",
-  "Easyhome, ISEO, Pierre Marlair, Nam Property, Latour & Petit : page de liste non accessible (autorisation non accordée)",
-  "Meusardennes : annonces illisibles (JavaScript)",
+  "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
+  "We Invest : nouvel appartement Namur, Quai de l’Écluse 7, 199 000 € (84 m², 2 ch., 3e étage, parking) — rattaché par erreur à la fiche Innov’Expert Place Léopold (même prix et surface) : à dissocier ; la liste Namur n’affiche plus 173428, 172948, 172105, 171044, 149150 (à vérifier)",
+  "Nam Property : l’appartement neuf Namur 47 m² est remis en ligne (fiche 7977475) à 198 000 € HTVA, soit 214 000 € TVAC 6 % : la « baisse » de 2 000 € est à relativiser",
+  "Agence Petyt : studio Namur (fiche 949) et penthouse Sorée (fiche 950) remis en ligne sous un nouveau numéro, mêmes prix que les fiches 903 et 898",
+  "Innov'Expert : Profondeville 250 000 € et Namur rue Delvaux 480 000 € hors budget ; Jambes rue des Masuis, Franière, Jemeppe Place communale 3 et 4, Namur Place Léopold, Jambes rue Kefer absents de la liste (vendus ?)",
+  "Stag : rien de nouveau dans le budget ; Jambes 159 000 €, Jambes 169 000 €, Namur 119 000 €, Namur 144 000 €, Profondeville 149 000 € toujours sous option",
+  "HV Immobilier : Jambes 150 000 € et Namur 199 000 € toujours sous option",
+  "Gilmont : duplex Namur 95 m² 195 000 € remis en ligne (fiche 10040) mais sous option",
+  "Abras : page appartements vide (« aucun bien disponible ») — fiches existantes à vérifier",
+  "Dubail, ISEO, Pierre Marlair : aucun nouvel appartement dans le budget et la zone",
+  "Easyhome : page de l'agence de Namur non accessible (autorisation non accordée)",
+  "Meusardennes, Nam Property (liste), Latour & Petit : annonces illisibles (JavaScript)",
   "S-Immo : liste illisible (redirection https → http en boucle)",
   "Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
   "Cap Sud Namur, ED Immo, AD-Immo, ERA (Namur) : site de l'agence introuvable",
-  "Agences : 26 annonce(s) retenue(s) sur 8 sites lus"
+  "Agences : 4 annonce(s) retenue(s) sur 12 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
