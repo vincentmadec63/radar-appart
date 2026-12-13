@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-13T06:45:57.630Z",
+ "lastRun": "2026-12-13T17:51:59.346Z",
  "added": 0,
  "priceDrops": 0,
  "total": 62,
@@ -21,16 +21,19 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des adresses d’agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
-  "S-Immo : Jambes 2 ch. 65 m² PEB B garage (fiche 1483) à 249 000 € et Bouge 2 ch. 68 m² terrasse garage (fiche 1441) à 279 000 € : hors budget",
-  "Stag : nouvel appartement Namur 2 ch. 98 m², terrasse, double garage, 349 000 € : hors budget ; Jambes 159 000 €, Namur 119 000 € et 144 000 €, Profondeville 149 000 € toujours sous option",
+  "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
+  "Stag : Jambes 159 000 €, Namur 119 000 € et 144 000 €, Profondeville 149 000 € toujours sous option ; Namur 2 ch. 98 m² à 349 000 € hors budget",
   "HV Immobilier : Jambes 150 000 € et Namur 199 000 € toujours sous option",
-  "Dubail : Jambes 289 000 € sous option ; Achêne hors zone",
-  "Abras : aucun appartement parmi les derniers biens ; ISEO : aucun appartement à vendre disponible",
-  "Meusardennes : annonces illisibles (JavaScript) ; Nam Property : site inaccessible (erreur serveur) ; Pierre Marlair : site inaccessible (robots.txt illisible)",
-  "Easyhome, Gilmont, Latour & Petit : page de liste non trouvée par recherche ; Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
-  "Cap Sud Namur, ED Immo, AD-Immo, ERA (Namur) : site de l’agence introuvable",
-  "Agences : 18 annonce(s) retenue(s) sur 9 sites lus"
+  "Easyhome : l'« appartement » Jambes 60 m² à 99 000 € est un bateau-logement marqué vendu, écarté",
+  "Innov'Expert : nouvel appartement Profondeville 2 ch. 86 m² à 250 000 € hors budget",
+  "Pierre Marlair : appartements de la 1re page à 315 000-320 000 €, hors budget",
+  "Agence Petyt : pages 2 et 3 seulement disponibles en copie d'octobre, non reprises",
+  "Meusardennes : annonces illisibles (JavaScript) ; Trevi, Century 21, Express-Immo : annonces illisibles (JavaScript)",
+  "S-Immo : site inaccessible (boucle de redirection 302) ; Latour & Petit : liste introuvable par recherche",
+  "Abras, ISEO, Gilmont : aucun appartement à vendre dans la zone ; Dubail : Jambes 289 000 € sous option",
+  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
+  "We Invest : Namur, quai de l'Écluse, 2 ch. 84 m² à 199 000 € est rattaché par la fusion à la fiche Innov'Expert place Léopold (82 m², 199 000 €) : rapprochement à vérifier, ce sont peut-être deux biens différents",
+  "Agences : 3 annonce(s) retenue(s) sur 14 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
