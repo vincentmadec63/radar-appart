@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-14T06:54:36.973Z",
+ "updatedAt": "2026-12-14T17:49:32.315Z",
  "listings": [
   {
    "id": "fknmvx",
@@ -318,6 +318,10 @@
     {
      "name": "dubail",
      "url": "https://dubailimmobilier.be/announce/Q5tL9huI9PGyfAfvrgCG"
+    },
+    {
+     "name": "century21",
+     "url": "https://www.century21.be/fr/properiete/a-vendre/appartement/namur/AxbG0J0By499wqggdr5B"
     }
    ],
    "price": 149000,
@@ -328,18 +332,18 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-14T17:49:22Z",
    "title": "Appartement 1 chambre rénové",
    "commune": "Namur",
    "postcode": "5000",
    "surface": 45,
    "bedrooms": 1,
-   "floor": null,
+   "floor": 3,
    "peb": "D",
    "exterieur": null,
-   "parking": null,
+   "parking": false,
    "ascenseur": null,
-   "cave": null,
+   "cave": false,
    "charges": null,
    "photo": "https://dubailimmobilier.be/storage/annonce/2026/11/251/images/REteHsvKJMa8MitPYJBuXaEUlNMwPQ29qogjGW8R.webp",
    "agency": "Dubail Immobilier",
@@ -2006,7 +2010,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-13T17:51:47Z",
+   "lastSeen": "2026-12-14T17:49:22Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
