@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-13T17:51:59.346Z",
+ "lastRun": "2026-12-14T06:54:36.973Z",
  "added": 0,
  "priceDrops": 0,
  "total": 62,
@@ -21,19 +21,17 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
-  "Stag : Jambes 159 000 €, Namur 119 000 € et 144 000 €, Profondeville 149 000 € toujours sous option ; Namur 2 ch. 98 m² à 349 000 € hors budget",
-  "HV Immobilier : Jambes 150 000 € et Namur 199 000 € toujours sous option",
-  "Easyhome : l'« appartement » Jambes 60 m² à 99 000 € est un bateau-logement marqué vendu, écarté",
-  "Innov'Expert : nouvel appartement Profondeville 2 ch. 86 m² à 250 000 € hors budget",
-  "Pierre Marlair : appartements de la 1re page à 315 000-320 000 €, hors budget",
-  "Agence Petyt : pages 2 et 3 seulement disponibles en copie d'octobre, non reprises",
+  "Lecture directe de la plupart des adresses d'agences refusée (autorisation non accordée en session non surveillée) ; agences lues via les liens trouvés par recherche web",
+  "Nam Property : nouvel appartement neuf Namur 1 ch. 47 m² à 198 000 € HTVA (214 000 € TVAC 6 % et honoraires) ; Jambes rue Masuis Jambois 3 ch. 89 m² sous option ; Floreffe 2 ch. 89 m² à 320 000 € hors budget",
+  "Gilmont : duplex Namur 2 ch. 95 m² à 195 000 € désormais sous option (nouvelle fiche 10040)",
+  "Stag : Namur 169 000 € toujours à vendre ; Jambes 159 000 €, Namur 119 000 € et 144 000 €, Profondeville 149 000 € toujours sous option ; Namur 295 000 € et 349 000 € hors budget",
+  "HV Immobilier : Jambes, rue du Pont des Ardennes (83 m²) marqué vendu",
+  "Dubail : Namur 149 000 € toujours en ligne ; Jambes 289 000 € sous option",
+  "Abras, ISEO, Easyhome : aucun nouvel appartement à vendre dans la zone",
   "Meusardennes : annonces illisibles (JavaScript) ; Trevi, Century 21, Express-Immo : annonces illisibles (JavaScript)",
-  "S-Immo : site inaccessible (boucle de redirection 302) ; Latour & Petit : liste introuvable par recherche",
-  "Abras, ISEO, Gilmont : aucun appartement à vendre dans la zone ; Dubail : Jambes 289 000 € sous option",
+  "Innov'Expert, Pierre Marlair, S-Immo, Latour & Petit : liste non lue cette fois (accès direct refusé, pas de lien de liste par recherche)",
   "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
-  "We Invest : Namur, quai de l'Écluse, 2 ch. 84 m² à 199 000 € est rattaché par la fusion à la fiche Innov'Expert place Léopold (82 m², 199 000 €) : rapprochement à vérifier, ce sont peut-être deux biens différents",
-  "Agences : 3 annonce(s) retenue(s) sur 14 sites lus"
+  "Agences : 2 annonce(s) retenue(s) sur 11 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
