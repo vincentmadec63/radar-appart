@@ -1,6 +1,267 @@
 {
- "updatedAt": "2026-12-14T17:49:32.315Z",
+ "updatedAt": "2026-12-15T06:50:59.322Z",
  "listings": [
+  {
+   "id": "uvbvo3",
+   "url": "https://www.trevi.be/fr/bien/7883426/8/appartement/Jambes",
+   "source": "trevi",
+   "sources": [
+    {
+     "name": "trevi",
+     "url": "https://www.trevi.be/fr/bien/7883426/8/appartement/Jambes"
+    }
+   ],
+   "price": 227000,
+   "priceHistory": [
+    {
+     "d": "2026-12-15T06:50:59.286Z",
+     "p": 227000
+    }
+   ],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Appartement 1 chambre neuf, résidence Vinci",
+   "commune": "Jambes",
+   "postcode": "5100",
+   "surface": 67,
+   "bedrooms": 1,
+   "floor": 2,
+   "peb": "A",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/honesty/Pictures/7883426/1920/b20e5f7168694388bee31736b652bf28.png",
+   "agency": "Trevi Namur",
+   "publishedAt": null,
+   "extrait": "Appartement 1 chambre dans la nouvelle résidence VINCI, près de l’Enjambée et de la Meuse. Parking et cave en option.",
+   "sale": "vente",
+   "street": "Avenue du Gouverneur Bovesse 29"
+  },
+  {
+   "id": "1l5gxqt",
+   "url": "https://www.trevi.be/fr/bien/7883423/8/studio/Jambes",
+   "source": "trevi",
+   "sources": [
+    {
+     "name": "trevi",
+     "url": "https://www.trevi.be/fr/bien/7883423/8/studio/Jambes"
+    },
+    {
+     "name": "trevi",
+     "url": "https://www.trevi.be/fr/bien/7883415/8/studio/Jambes"
+    }
+   ],
+   "price": 195000,
+   "priceHistory": [
+    {
+     "d": "2026-12-15T06:50:59.286Z",
+     "p": 195000
+    }
+   ],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Studio neuf, résidence Vinci",
+   "commune": "Jambes",
+   "postcode": "5100",
+   "surface": 42,
+   "bedrooms": 0,
+   "floor": null,
+   "peb": "A",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/honesty/Pictures/7883423/1920/c2bd902932f54a17bfabc47f73c46613.jpg",
+   "agency": "Trevi Namur",
+   "publishedAt": null,
+   "extrait": "Studio de 42 m² dans la nouvelle résidence VINCI, près de l’Enjambée et de la Meuse. Parking et cave en option.",
+   "sale": "vente",
+   "street": "Avenue du Gouverneur Bovesse 29",
+   "relistedAt": "2026-12-15T06:50:59.286Z"
+  },
+  {
+   "id": "1wjxc2v",
+   "url": "https://www.trevi.be/fr/bien/7883425/8/studio/Jambes",
+   "source": "trevi",
+   "sources": [
+    {
+     "name": "trevi",
+     "url": "https://www.trevi.be/fr/bien/7883425/8/studio/Jambes"
+    }
+   ],
+   "price": null,
+   "priceHistory": [],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Studio neuf, résidence Vinci",
+   "commune": "Jambes",
+   "postcode": "5100",
+   "surface": 42,
+   "bedrooms": 0,
+   "floor": null,
+   "peb": "A",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/honesty/Pictures/7883425/1920/c8ceea6fbd9248bcbd80318cc33f2e1d.png",
+   "agency": "Trevi Namur",
+   "publishedAt": null,
+   "extrait": "Studio de 42 m² dans la nouvelle résidence VINCI, près de l’Enjambée et de la Meuse. Parking et cave en option.",
+   "sale": "vente",
+   "street": "Avenue du Gouverneur Bovesse 29"
+  },
+  {
+   "id": "1u4katm",
+   "url": "https://www.century21.be/fr/properiete/a-vendre/appartement/profondeville/R4Tn9Z4BALnUk-JFk8t6",
+   "source": "century21",
+   "sources": [
+    {
+     "name": "century21",
+     "url": "https://www.century21.be/fr/properiete/a-vendre/appartement/profondeville/R4Tn9Z4BALnUk-JFk8t6"
+    }
+   ],
+   "price": 149000,
+   "priceHistory": [
+    {
+     "d": "2026-12-15T06:50:59.286Z",
+     "p": 149000
+    }
+   ],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Appartement 2 chambres, parc de La Hulle",
+   "commune": "Profondeville",
+   "postcode": "5170",
+   "surface": 88,
+   "bedrooms": 2,
+   "floor": 1,
+   "peb": "F",
+   "exterieur": null,
+   "parking": true,
+   "ascenseur": null,
+   "cave": false,
+   "charges": null,
+   "photo": "https://images.century21.be/eyJrZXkiOiJwcm9wZXJ0eS1hc3NldHMvUjRUbjlaNEJBTG5Vay1KRms4dDYvZGE3NTNhYWItYzMyOC00ODBlLWIwOTYtOGI0MmMxOWY1YjhiLTAuanBnIiwiZWRpdHMiOnsianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbCwicmVzaXplIjp7IndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwid2lkdGgiOjkwMCwiaGVpZ2h0Ijo2MDB9fSwibGFzdE1vZGlmaWVkRGF0ZSI6IjIwMjYtMDctMTVUMTE6MzM6NTAuNjc3In0=",
+   "agency": "Century 21 Immo Demeuse",
+   "publishedAt": null,
+   "extrait": "Dans l’ancien collège de La Hulle, cadre calme et verdoyant, jardins communs. Actuellement loué. Faire offre à partir de 149 000 €.",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "1kj6c0z",
+   "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2824-appartement-2-chambres-cave.html",
+   "source": "marlair",
+   "sources": [
+    {
+     "name": "marlair",
+     "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2824-appartement-2-chambres-cave.html"
+    }
+   ],
+   "price": 240000,
+   "priceHistory": [
+    {
+     "d": "2026-12-15T06:50:59.286Z",
+     "p": 240000
+    }
+   ],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Appartement 2 chambres + cave",
+   "commune": "Jambes",
+   "postcode": "5100",
+   "surface": 96,
+   "bedrooms": 2,
+   "floor": 6,
+   "peb": "B",
+   "exterieur": null,
+   "parking": false,
+   "ascenseur": true,
+   "cave": true,
+   "charges": null,
+   "photo": "https://cdn.omnicasapictures.com/data.public/806-20200910090622/0/217/E1639245411138629435_2824AL.jpg",
+   "agency": "Pierre Marlair & Co",
+   "publishedAt": null,
+   "extrait": "Perché au 6e étage (avec ascenseur), cet appartement rénové coche les cases essentielles d’un quotidien agréable.",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "mussjw",
+   "url": "https://www.expressimmoprestige.be/fr/a-vendre/namur/appartement-renove-avec-terrasse-de-14-m%C2%B2-a-jambes/1830/",
+   "source": "expressimmo",
+   "sources": [
+    {
+     "name": "expressimmo",
+     "url": "https://www.expressimmoprestige.be/fr/a-vendre/namur/appartement-renove-avec-terrasse-de-14-m%C2%B2-a-jambes/1830/"
+    }
+   ],
+   "price": null,
+   "priceHistory": [],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Appartement rénové avec terrasse de 14 m²",
+   "commune": "Jambes",
+   "postcode": null,
+   "surface": null,
+   "bedrooms": null,
+   "floor": null,
+   "peb": null,
+   "exterieur": true,
+   "parking": null,
+   "ascenseur": null,
+   "cave": null,
+   "charges": null,
+   "photo": "https://cdn.omnicasapictures.com/data.public/1696-20210426111504/0/055/E2639252430870541455_1830AL.jpg?639252358870490000",
+   "agency": "Express-Immo Prestige",
+   "publishedAt": null,
+   "extrait": "Appartement rénové et lumineux à Jambes, avec une terrasse d’environ 14 m².",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "1ux25os",
+   "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement/7654873",
+   "source": "latourpetit",
+   "sources": [
+    {
+     "name": "latourpetit",
+     "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement/7654873"
+    }
+   ],
+   "price": 208800,
+   "priceHistory": [
+    {
+     "d": "2026-12-15T06:50:59.286Z",
+     "p": 208800
+    }
+   ],
+   "firstSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "title": "Appartement neuf, résidence Le Patio",
+   "commune": "Namur",
+   "postcode": "5000",
+   "surface": null,
+   "bedrooms": null,
+   "floor": null,
+   "peb": "A",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/latourpetit/Pictures/7654873/1920/c61dd6b0241f4a4cbabe2dda431b04dc.jpg",
+   "agency": "Latour & Petit",
+   "publishedAt": null,
+   "extrait": "Résidence Le Patio, à proximité directe du centre-ville, à partir de 208 800 €. Parking et cave en sus.",
+   "sale": "vente",
+   "street": null
+  },
   {
    "id": "fknmvx",
    "url": "https://www.meusardennes.be/fr/bien/a-vendre/appartement/5000-namur/7961367",
@@ -57,7 +318,7 @@
     }
    ],
    "firstSeen": "2026-12-09T17:53:00Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio meublé, Résidence Inside",
    "commune": "Namur",
    "postcode": "5000",
@@ -133,7 +394,7 @@
     }
    ],
    "firstSeen": "2026-11-26T06:44:05Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio – Namur (La Plante)",
    "commune": "Namur",
    "postcode": "5000",
@@ -370,7 +631,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres",
    "commune": "Jambes",
    "postcode": null,
@@ -420,7 +681,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-14T06:54:36Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -552,7 +813,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
@@ -591,7 +852,7 @@
     }
    ],
    "firstSeen": "2026-11-17T06:48:01Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres au rez avec terrasses et jardin",
    "commune": "Namur",
    "postcode": "5000",
@@ -743,7 +1004,7 @@
     }
    ],
    "firstSeen": "2026-11-10T06:48:37Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres",
    "commune": "Sambreville",
    "postcode": "5060",
@@ -819,7 +1080,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement lumineux avec garage et cave",
    "commune": "Namur",
    "postcode": "5000",
@@ -861,7 +1122,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-11T06:46:19Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement une chambre avec mezzanine, 71 m²",
    "commune": "Andenne",
    "postcode": "5300",
@@ -911,7 +1172,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 1 chambre, Ohey",
    "commune": "Ohey",
    "postcode": "5350",
@@ -988,7 +1249,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement deux chambres avec terrasse",
    "commune": "Jambes",
    "postcode": "5100",
@@ -1038,7 +1299,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-11-17T06:48:01Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres neuf avec balcon",
    "commune": "Vitrival",
    "postcode": "5070",
@@ -1352,7 +1613,7 @@
     }
    ],
    "firstSeen": "2026-11-01T17:53:50Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio à Erpent",
    "commune": "Erpent",
    "postcode": "5101",
@@ -1694,7 +1955,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres – Courrière",
    "commune": "Courrière",
    "postcode": "5336",
@@ -1732,7 +1993,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -1770,7 +2031,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -1808,7 +2069,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 1 chambre – Jemeppe-sur-Sambre",
    "commune": "Jemeppe-sur-Sambre",
    "postcode": "5190",
@@ -1922,7 +2183,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
@@ -1964,7 +2225,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-13T06:45:57Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2010,7 +2271,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-14T17:49:22Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
@@ -2048,7 +2309,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-12T17:51:05Z",
+   "lastSeen": "2026-12-15T06:50:59.286Z",
    "title": "Studio – Namur",
    "commune": "Namur",
    "postcode": "5000",
