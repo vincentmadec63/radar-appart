@@ -1,6 +1,186 @@
 {
- "updatedAt": "2026-12-17T07:00:18.107Z",
+ "updatedAt": "2026-12-17T17:50:31.961Z",
  "listings": [
+  {
+   "id": "d0qigl",
+   "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement-1-chambres/7966469",
+   "source": "latourpetit",
+   "sources": [
+    {
+     "name": "latourpetit",
+     "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement-1-chambres/7966469"
+    }
+   ],
+   "price": 215000,
+   "priceHistory": [
+    {
+     "d": "2026-12-17T17:50:31.410Z",
+     "p": 215000
+    }
+   ],
+   "firstSeen": "2026-12-17T17:50:31.410Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
+   "title": "Appartement 1 chambre neuf avec terrasse",
+   "commune": "Namur",
+   "postcode": "5000",
+   "surface": 57,
+   "bedrooms": 1,
+   "floor": 5,
+   "peb": "A",
+   "exterieur": true,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/latourpetit/Pictures/7966469/1920/6bbd7bbd3ac744028eb7423e6fa6fd0f.jpg",
+   "agency": "Latour & Petit",
+   "publishedAt": null,
+   "extrait": "Neuf, terrasse de 7,71 m², disponible en novembre 2027. Parking et cave vendus en sus.",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "q9ngdm",
+   "url": "https://latouretpetit.be/nos-biens/vente/5000-namur-appartement-1-chambres/7982419",
+   "source": "latourpetit",
+   "sources": [
+    {
+     "name": "latourpetit",
+     "url": "https://latouretpetit.be/nos-biens/vente/5000-namur-appartement-1-chambres/7982419"
+    }
+   ],
+   "price": null,
+   "priceHistory": [],
+   "firstSeen": "2026-12-17T17:50:31.410Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
+   "title": "Appartement 1 chambre neuf avec terrasse",
+   "commune": "Namur",
+   "postcode": "5000",
+   "surface": 67,
+   "bedrooms": 1,
+   "floor": 2,
+   "peb": "A",
+   "exterieur": true,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/latourpetit/Pictures/7982419/1920/0ca1f02ed08a49c8beade123e32aabe3.png",
+   "agency": "Latour & Petit",
+   "publishedAt": null,
+   "extrait": "Neuf, 66,8 m², terrasse. Parking et cave vendus en sus.",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "wrcz62",
+   "url": "https://latouretpetit.be/nos-biens/vente/5000-namur-appartement-1-chambres/7982305",
+   "source": "latourpetit",
+   "sources": [
+    {
+     "name": "latourpetit",
+     "url": "https://latouretpetit.be/nos-biens/vente/5000-namur-appartement-1-chambres/7982305"
+    }
+   ],
+   "price": null,
+   "priceHistory": [],
+   "firstSeen": "2026-12-17T17:50:31.410Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
+   "title": "Appartement 1 chambre neuf avec terrasse",
+   "commune": "Namur",
+   "postcode": "5000",
+   "surface": 69,
+   "bedrooms": 1,
+   "floor": 4,
+   "peb": "A",
+   "exterieur": true,
+   "parking": null,
+   "ascenseur": true,
+   "cave": null,
+   "charges": null,
+   "photo": "https://r2.storagewhise.eu/latourpetit/Pictures/7982305/1920/45a02004f3ef4bb7a869a2c7960ea3f3.png",
+   "agency": "Latour & Petit",
+   "publishedAt": null,
+   "extrait": "Neuf, 68,93 m², terrasse, à 500 m de la gare. Parking et cave vendus en sus.",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "lvnpp2",
+   "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2903-spacieux-appartement-de-140-m-avec-2-chambres-grenier-amenageable-de-75-m-et-caves.html",
+   "source": "marlair",
+   "sources": [
+    {
+     "name": "marlair",
+     "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2903-spacieux-appartement-de-140-m-avec-2-chambres-grenier-amenageable-de-75-m-et-caves.html"
+    }
+   ],
+   "price": 179000,
+   "priceHistory": [
+    {
+     "d": "2026-12-17T17:50:31.410Z",
+     "p": 179000
+    }
+   ],
+   "firstSeen": "2026-12-17T17:50:31.410Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
+   "title": "Appartement 2 chambres, grenier aménageable et caves",
+   "commune": "Bois-de-Villers",
+   "postcode": "5170",
+   "surface": 140,
+   "bedrooms": 2,
+   "floor": null,
+   "peb": "F",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": null,
+   "cave": true,
+   "charges": null,
+   "photo": "https://cdn.omnicasapictures.com/data.public/806-20200910090622/0/228/E3639331112480582836_2903AL.jpg",
+   "agency": "Pierre Marlair & Co",
+   "publishedAt": null,
+   "extrait": "Faire offre à partir de 179 000 €. Loué, départ des locataires annoncé pour avril 2027. Trois caves (70 m²).",
+   "sale": "vente",
+   "street": null
+  },
+  {
+   "id": "1qd3r1z",
+   "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2904-appartement-1-chambre-renove-beaux-volumes-et-potentiel-d-amenagement-peb-c.html",
+   "source": "marlair",
+   "sources": [
+    {
+     "name": "marlair",
+     "url": "https://www.pierremarlair.be/oc/liste-proprietes/acheter-0/2904-appartement-1-chambre-renove-beaux-volumes-et-potentiel-d-amenagement-peb-c.html"
+    }
+   ],
+   "price": 159000,
+   "priceHistory": [
+    {
+     "d": "2026-12-17T17:50:31.410Z",
+     "p": 159000
+    }
+   ],
+   "firstSeen": "2026-12-17T17:50:31.410Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
+   "title": "Appartement 1 chambre rénové",
+   "commune": "Bois-de-Villers",
+   "postcode": "5170",
+   "surface": 85,
+   "bedrooms": 1,
+   "floor": null,
+   "peb": "C",
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": null,
+   "cave": null,
+   "charges": null,
+   "photo": "https://cdn.omnicasapictures.com/data.public/806-20200910090622/0/228/E3639331117123802762_2904AL.jpg",
+   "agency": "Pierre Marlair & Co",
+   "publishedAt": null,
+   "extrait": "Faire offre à partir de 159 000 €. Trois niveaux, actuellement loué. Frais de division et de copropriété en supplément.",
+   "sale": "vente",
+   "street": null
+  },
   {
    "id": "15c5cb",
    "url": "https://abras-immo.be/achat,appartement-studio-de-55-m-au-3eme-etage-avec-terrasse-de-9m,7629180",
@@ -95,7 +275,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 1 chambre neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -137,7 +317,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -171,7 +351,7 @@
    "price": null,
    "priceHistory": [],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -247,7 +427,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres + cave",
    "commune": "Jambes",
    "postcode": "5100",
@@ -322,7 +502,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement neuf, résidence Le Patio",
    "commune": "Namur",
    "postcode": "5000",
@@ -398,7 +578,7 @@
     }
    ],
    "firstSeen": "2026-12-09T17:53:00Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio meublé, Résidence Inside",
    "commune": "Namur",
    "postcode": "5000",
@@ -474,7 +654,7 @@
     }
    ],
    "firstSeen": "2026-11-26T06:44:05Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio – Namur (La Plante)",
    "commune": "Namur",
    "postcode": "5000",
@@ -673,7 +853,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 1 chambre rénové",
    "commune": "Namur",
    "postcode": "5000",
@@ -711,7 +891,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres",
    "commune": "Jambes",
    "postcode": null,
@@ -761,7 +941,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -932,7 +1112,7 @@
     }
    ],
    "firstSeen": "2026-11-17T06:48:01Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres au rez avec terrasses et jardin",
    "commune": "Namur",
    "postcode": "5000",
@@ -1084,7 +1264,7 @@
     }
    ],
    "firstSeen": "2026-11-10T06:48:37Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres",
    "commune": "Sambreville",
    "postcode": "5060",
@@ -1160,7 +1340,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement lumineux avec garage et cave",
    "commune": "Namur",
    "postcode": "5000",
@@ -1202,7 +1382,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement une chambre avec mezzanine, 71 m²",
    "commune": "Andenne",
    "postcode": "5300",
@@ -1252,7 +1432,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 1 chambre, Ohey",
    "commune": "Ohey",
    "postcode": "5350",
@@ -1329,7 +1509,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement deux chambres avec terrasse",
    "commune": "Jambes",
    "postcode": "5100",
@@ -1379,7 +1559,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres neuf avec balcon",
    "commune": "Vitrival",
    "postcode": "5070",
@@ -1541,7 +1721,7 @@
     }
    ],
    "firstSeen": "2026-11-05T06:46:27Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement neuf 2 chambres avec terrasse",
    "commune": "Andenne",
    "postcode": "5300",
@@ -2035,7 +2215,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres – Courrière",
    "commune": "Courrière",
    "postcode": "5336",
@@ -2073,7 +2253,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2111,7 +2291,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2149,7 +2329,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 1 chambre – Jemeppe-sur-Sambre",
    "commune": "Jemeppe-sur-Sambre",
    "postcode": "5190",
@@ -2263,7 +2443,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
@@ -2305,7 +2485,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Appartement 2 chambres – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2389,7 +2569,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-17T07:00:18.078Z",
+   "lastSeen": "2026-12-17T17:50:31.410Z",
    "title": "Studio – Namur",
    "commune": "Namur",
    "postcode": "5000",
