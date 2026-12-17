@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-16T17:45:22.045Z",
+ "updatedAt": "2026-12-17T07:00:18.107Z",
  "listings": [
   {
    "id": "15c5cb",
@@ -95,7 +95,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 1 chambre neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -137,7 +137,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -171,7 +171,7 @@
    "price": null,
    "priceHistory": [],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio neuf, résidence Vinci",
    "commune": "Jambes",
    "postcode": "5100",
@@ -247,7 +247,7 @@
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres + cave",
    "commune": "Jambes",
    "postcode": "5100",
@@ -310,15 +310,19 @@
      "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement/7654873"
     }
    ],
-   "price": 208800,
+   "price": 199800,
    "priceHistory": [
     {
      "d": "2026-12-15T06:50:59.286Z",
      "p": 208800
+    },
+    {
+     "d": "2026-12-17T07:00:18.078Z",
+     "p": 199800
     }
    ],
    "firstSeen": "2026-12-15T06:50:59.286Z",
-   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement neuf, résidence Le Patio",
    "commune": "Namur",
    "postcode": "5000",
@@ -394,7 +398,7 @@
     }
    ],
    "firstSeen": "2026-12-09T17:53:00Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio meublé, Résidence Inside",
    "commune": "Namur",
    "postcode": "5000",
@@ -669,7 +673,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-15T17:46:01.657Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 1 chambre rénové",
    "commune": "Namur",
    "postcode": "5000",
@@ -707,7 +711,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-15T06:50:59.286Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres",
    "commune": "Jambes",
    "postcode": null,
@@ -757,7 +761,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -928,7 +932,7 @@
     }
    ],
    "firstSeen": "2026-11-17T06:48:01Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres au rez avec terrasses et jardin",
    "commune": "Namur",
    "postcode": "5000",
@@ -1080,7 +1084,7 @@
     }
    ],
    "firstSeen": "2026-11-10T06:48:37Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres",
    "commune": "Sambreville",
    "postcode": "5060",
@@ -1156,7 +1160,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement lumineux avec garage et cave",
    "commune": "Namur",
    "postcode": "5000",
@@ -1248,7 +1252,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 1 chambre, Ohey",
    "commune": "Ohey",
    "postcode": "5350",
@@ -1375,7 +1379,7 @@
     }
    ],
    "firstSeen": "2026-11-06T06:49:22Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres neuf avec balcon",
    "commune": "Vitrival",
    "postcode": "5070",
@@ -1537,7 +1541,7 @@
     }
    ],
    "firstSeen": "2026-11-05T06:46:27Z",
-   "lastSeen": "2026-12-15T17:46:01.657Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement neuf 2 chambres avec terrasse",
    "commune": "Andenne",
    "postcode": "5300",
@@ -2031,7 +2035,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres – Courrière",
    "commune": "Courrière",
    "postcode": "5336",
@@ -2069,7 +2073,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2107,7 +2111,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2145,7 +2149,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 1 chambre – Jemeppe-sur-Sambre",
    "commune": "Jemeppe-sur-Sambre",
    "postcode": "5190",
@@ -2259,7 +2263,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
@@ -2301,7 +2305,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Appartement 2 chambres – Jambes",
    "commune": "Jambes",
    "postcode": "5100",
@@ -2385,7 +2389,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-16T17:45:21.988Z",
+   "lastSeen": "2026-12-17T07:00:18.078Z",
    "title": "Studio – Namur",
    "commune": "Namur",
    "postcode": "5000",
