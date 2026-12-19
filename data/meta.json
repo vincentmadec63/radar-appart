@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-18T17:43:40.778Z",
+ "lastRun": "2026-12-19T06:55:51.760Z",
  "added": 0,
  "priceDrops": 0,
  "total": 76,
@@ -24,12 +24,16 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Relève du soir : lecture des pages d'agences refusée (demande d'autorisation sans réponse) et pages introuvables via la recherche web ; annonces existantes conservées telles quelles",
-  "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : pas de page propre à l’agence",
-  "Namur centre, 1 ch. 45 m² : même bien chez Dubail (place du Marché aux Légumes, 149 000 €, PEB D) et Century 21 Les Lacs (rue des Echasseurs, offres à partir de 145 000 €, PEB C) ; la « baisse » vient de l'écart entre les deux agences, à confirmer (relevé du matin)",
-  "À voir à la main : We Invest, Namur quai de l’Écluse 7/78, 2 ch. 84 m², à partir de 199 000 €, PEB C (https://weinvest.be/fr-BE/property/for-sale/namur/apartment/175149). Non ajouté : la fusion le rattache à tort à l’appartement Innov’Expert place Léopold (relevé du matin)",
-  "À voir à la main : Trevi, Namur rue Galliot 11, 2 ch. 60 m², 219 000 €, 3e étage, PEB F, garage et cave (https://www.trevi.be/fr/bien/7938680/8/appartement/Namur). Non ajouté : la fusion le confondrait avec le rez We Invest de 62 m² au même prix (relevé du matin)",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Lecture directe des pages d’agences toujours bloquée (autorisation sans réponse) ; pages relues via la recherche web quand c’était possible",
+  "Stag : 4 appartements suivis passés « sous option » (Jambes 159 000 € 71 m², Namur studio 119 000 €, Namur 144 000 € 70 m², Profondeville 149 000 € 118 m²)",
+  "Abras : la page appartements affiche « aucun bien disponible » ; les 4 annonces Abras suivies ne sont plus en ligne (à confirmer)",
+  "Innov’Expert : plusieurs appartements suivis n’apparaissent plus dans la liste (Namur 119 000 € 29 m², Erpent 125 000 €, Franière, Jemeppe place Communale, place Léopold, rue Kefer, rue des Masuis) : vendus ou retirés, à confirmer",
+  "Innov’Expert Profondeville, route de Floreffe 9, 2 ch. 86 m², 250 000 € : au-dessus du budget + 10 %, non ajouté",
+  "S-Immo : redirection en boucle (https → http), page illisible",
+  "Easyhome : fiche Jambes 1 ch. 60 m² incohérente (contenu d’un autre bien), non ajoutée",
+  "Meusardennes, Nam Property, HV Immobilier, Latour & Petit, Trevi, Century 21, Express-Immo, Easyhome (liste) : pages non lues (autorisation ou JavaScript)",
+  "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : liens era.be renvoient vers l’accueil du réseau, pas de page propre à l’agence",
+  "Agences : 20 annonce(s) retenue(s) sur 9 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
