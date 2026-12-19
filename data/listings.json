@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-19T06:55:51.760Z",
+ "updatedAt": "2026-12-19T17:51:25.721Z",
  "listings": [
   {
    "id": "d0qigl",
@@ -949,7 +949,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-19T06:55:51Z",
+   "lastSeen": "2026-12-19T17:51:25Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -1081,7 +1081,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-19T06:55:51Z",
+   "lastSeen": "2026-12-19T17:51:25Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
@@ -1440,14 +1440,14 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-19T06:55:51Z",
+   "lastSeen": "2026-12-19T17:51:25Z",
    "title": "Appartement 1 chambre, Ohey",
    "commune": "Ohey",
    "postcode": "5350",
    "surface": 64,
    "bedrooms": 1,
    "floor": null,
-   "peb": null,
+   "peb": "A",
    "exterieur": true,
    "parking": null,
    "ascenseur": null,
@@ -1456,7 +1456,7 @@
    "photo": "https://cdn.omnicasapictures.com/data.public/1893-20231018170855/0/078/E2639211057008715705_3977AL.jpg?639225655160150000",
    "agency": "Innov’Expert",
    "publishedAt": null,
-   "extrait": null,
+   "extrait": "Appartement en excellent état de 64 m² avec une chambre, une salle de bain, une cuisine équipée et une terrasse.",
    "sale": "vente",
    "street": "Clos de Maillen 1/5",
    "relistedAt": "2026-11-09T17:44:03.730Z"
@@ -2539,7 +2539,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-15T17:46:01.657Z",
+   "lastSeen": "2026-12-19T17:51:25Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",

@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-19T06:55:51.760Z",
+ "lastRun": "2026-12-19T17:51:25.721Z",
  "added": 0,
  "priceDrops": 0,
  "total": 76,
@@ -24,16 +24,15 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des pages d’agences toujours bloquée (autorisation sans réponse) ; pages relues via la recherche web quand c’était possible",
-  "Stag : 4 appartements suivis passés « sous option » (Jambes 159 000 € 71 m², Namur studio 119 000 €, Namur 144 000 € 70 m², Profondeville 149 000 € 118 m²)",
-  "Abras : la page appartements affiche « aucun bien disponible » ; les 4 annonces Abras suivies ne sont plus en ligne (à confirmer)",
-  "Innov’Expert : plusieurs appartements suivis n’apparaissent plus dans la liste (Namur 119 000 € 29 m², Erpent 125 000 €, Franière, Jemeppe place Communale, place Léopold, rue Kefer, rue des Masuis) : vendus ou retirés, à confirmer",
-  "Innov’Expert Profondeville, route de Floreffe 9, 2 ch. 86 m², 250 000 € : au-dessus du budget + 10 %, non ajouté",
+  "Lecture directe des pages d’agences toujours bloquée (autorisation sans réponse) ; pages relues via les liens de la recherche web quand c’était possible",
+  "Meusardennes, Nam Property, HV Immobilier, Latour & Petit : annonces illisibles (autorisation de lecture non accordée)",
+  "Trevi, Century 21, Express-Immo : annonces illisibles (JavaScript)",
   "S-Immo : redirection en boucle (https → http), page illisible",
-  "Easyhome : fiche Jambes 1 ch. 60 m² incohérente (contenu d’un autre bien), non ajoutée",
-  "Meusardennes, Nam Property, HV Immobilier, Latour & Petit, Trevi, Century 21, Express-Immo, Easyhome (liste) : pages non lues (autorisation ou JavaScript)",
-  "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : liens era.be renvoient vers l’accueil du réseau, pas de page propre à l’agence",
-  "Agences : 20 annonce(s) retenue(s) sur 9 sites lus"
+  "Abras : la page appartements affiche « aucun bien disponible »",
+  "Stag : toujours sous option (Jambes 159 000 € 71 m², Namur studio 119 000 €, Namur 144 000 € 70 m², Profondeville 149 000 € 118 m²)",
+  "Innov’Expert Profondeville, route de Floreffe 9, 86 m², 250 000 € et Petyt Auvelais 259 000 € / 265 000 € : au-dessus du budget + 10 %, non ajoutés",
+  "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : pas de page propre à l’agence",
+  "Agences : 5 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
