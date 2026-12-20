@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-19T17:51:25.721Z",
+ "lastRun": "2026-12-20T06:44:53.859Z",
  "added": 0,
  "priceDrops": 0,
  "total": 76,
@@ -25,14 +25,13 @@
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
   "Lecture directe des pages d’agences toujours bloquée (autorisation sans réponse) ; pages relues via les liens de la recherche web quand c’était possible",
-  "Meusardennes, Nam Property, HV Immobilier, Latour & Petit : annonces illisibles (autorisation de lecture non accordée)",
-  "Trevi, Century 21, Express-Immo : annonces illisibles (JavaScript)",
-  "S-Immo : redirection en boucle (https → http), page illisible",
+  "Easyhome, Gilmont, ISEO, Nam Property, S-Immo, HV Immobilier, Latour & Petit, Trevi, Century 21, Express-Immo : pages non relues cette fois (autorisation de lecture non accordée ou JavaScript)",
+  "Meusardennes : annonces illisibles (JavaScript) ; fiches individuelles en erreur",
   "Abras : la page appartements affiche « aucun bien disponible »",
+  "Innov’Expert : aucun appartement à vendre affiché sur la page générale",
   "Stag : toujours sous option (Jambes 159 000 € 71 m², Namur studio 119 000 €, Namur 144 000 € 70 m², Profondeville 149 000 € 118 m²)",
-  "Innov’Expert Profondeville, route de Floreffe 9, 86 m², 250 000 € et Petyt Auvelais 259 000 € / 265 000 € : au-dessus du budget + 10 %, non ajoutés",
   "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : pas de page propre à l’agence",
-  "Agences : 5 annonce(s) retenue(s) sur 10 sites lus"
+  "Agences : 7 annonce(s) retenue(s) sur 7 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
