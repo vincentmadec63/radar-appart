@@ -1,7 +1,7 @@
 {
- "lastRun": "2026-12-20T06:44:53.859Z",
+ "lastRun": "2026-12-20T17:48:37.778Z",
  "added": 0,
- "priceDrops": 0,
+ "priceDrops": 1,
  "total": 76,
  "sources": {
   "latourpetit": 5,
@@ -13,7 +13,7 @@
   "meusardennes": 5,
   "weinvest": 10,
   "stag": 5,
-  "hvimmo": 1,
+  "hvimmo": 2,
   "petyt": 16,
   "dubail": 1,
   "innovexpert": 22,
@@ -24,14 +24,18 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des pages d’agences toujours bloquée (autorisation sans réponse) ; pages relues via les liens de la recherche web quand c’était possible",
-  "Easyhome, Gilmont, ISEO, Nam Property, S-Immo, HV Immobilier, Latour & Petit, Trevi, Century 21, Express-Immo : pages non relues cette fois (autorisation de lecture non accordée ou JavaScript)",
-  "Meusardennes : annonces illisibles (JavaScript) ; fiches individuelles en erreur",
-  "Abras : la page appartements affiche « aucun bien disponible »",
-  "Innov’Expert : aucun appartement à vendre affiché sur la page générale",
-  "Stag : toujours sous option (Jambes 159 000 € 71 m², Namur studio 119 000 €, Namur 144 000 € 70 m², Profondeville 149 000 € 118 m²)",
-  "Cap Sud Namur, ED Immo, AD-Immo : site de l’agence introuvable ; ERA (Namur) : pas de page propre à l’agence",
-  "Agences : 7 annonce(s) retenue(s) sur 7 sites lus"
+  "HV Immobilier : studio La Plante (Namur, 40 m²) republié sous une nouvelle référence à 135 000 € (au lieu de 140 000 €)",
+  "Gilmont : duplex 2 ch. 95 m² (Namur, 195 000 €) désormais sous option",
+  "Stag : toujours sous option (Namur 159 000 € 71 m², studio 119 000 €, 144 000 € 70 m², Profondeville 149 000 € 118 m²) ; seul Jambes 169 000 € 68 m² reste disponible",
+  "Easyhome : fiche « appartement Jambes 60 m² 99 000 € » incohérente (décrit un bateau, mention vendu), non retenue",
+  "ISEO : tous les appartements affichés sont vendus ; Abras : aucun bien disponible",
+  "We Invest, Pierre Marlair, Latour & Petit, Innov’Expert : lecture des pages non autorisée cette fois (demande d’autorisation sans réponse)",
+  "Meusardennes, Nam Property, Express-Immo, Trevi, Century 21 : annonces illisibles (JavaScript)",
+  "Cap Sud Namur : site de l’agence introuvable",
+  "ERA (Namur) : site de l’agence introuvable",
+  "ED Immo : site de l’agence introuvable",
+  "AD-Immo : site de l’agence introuvable",
+  "Agences : 8 annonce(s) retenue(s) sur 9 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
