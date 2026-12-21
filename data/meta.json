@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-21T06:50:27.315Z",
+ "lastRun": "2026-12-21T17:43:40.262Z",
  "added": 0,
  "priceDrops": 0,
  "total": 76,
@@ -24,18 +24,18 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Easyhome, Pierre Marlair, S-Immo, Dubail (liste), Meusardennes, HV Immobilier, Trevi, Century 21, Express-Immo : lecture des pages non autorisée cette fois (demande d’autorisation sans réponse)",
-  "Nam Property, Latour & Petit : annonces illisibles (JavaScript)",
-  "Stag : toujours sous option (Namur 159 000 € 71 m², studio 119 000 €, 144 000 € 70 m², Profondeville 149 000 € 118 m²) ; Jambes 169 000 € 68 m² reste disponible",
-  "HV Immobilier : appartement 2 ch. rue Bas de la Place (Namur, 199 000 €) sous option",
-  "Dubail : appartement Jambes rue Pierre du Diable (279 000 €) vendu, hors budget",
-  "ISEO : tous les appartements affichés sont vendus ; Abras : aucun bien disponible ; Gilmont : aucun appartement à vendre dans la zone",
-  "Innov’Expert : Ohey, Clos de Maillen — 3 lots supplémentaires à 195 000 € (64 m², 1 ch.) ; Profondeville 250 000 € hors budget",
-  "Cap Sud Namur : site de l’agence introuvable",
-  "ERA (Namur) : site de l’agence introuvable",
-  "ED Immo : site de l’agence introuvable",
-  "AD-Immo : site de l’agence introuvable",
-  "Agences : 7 annonce(s) retenue(s) sur 7 sites lus"
+  "Meusardennes, Nam Property, HV (pagination), Trevi, Century 21, Express-Immo : annonces illisibles (JavaScript)",
+  "Latour & Petit : la page d'accueil ne montre que des biens bruxellois, aucun bien namurois lisible",
+  "Gilmont : duplex 2 ch. 95 m² Namur (195 000 €) désormais sous option",
+  "Stag : Namur 159 000 € 71 m², studio 119 000 €, 144 000 € 70 m², Profondeville 149 000 € 118 m² toujours sous option ; Jambes/Namur 169 000 € 68 m² reste disponible",
+  "HV Immobilier : appartement 2 ch. Namur 199 000 € 68 m² sous option",
+  "Saint-Servais, 119 000 € : vendu selon l'agence (Petyt, fiche 901)",
+  "Innov'Expert : Ohey, Clos de Maillen — lots 3974, 3975, 3976 (195 000 €, 64 m²) sous option",
+  "Easyhome : « appartement » Jambes 99 000 € 60 m² rue des Peupliers = bateau amarré, marqué vendu ; écarté",
+  "Dubail : Jambes rue Pierre du Diable 289 000 € sous option, hors budget",
+  "ISEO : tous les appartements affichés sont vendus ; Abras : aucun bien disponible ; We Invest : aucun bien dans la zone sur la page lue",
+  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
+  "Agences : 3 annonce(s) retenue(s) sur 17 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }

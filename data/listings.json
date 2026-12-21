@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-21T06:50:27.315Z",
+ "updatedAt": "2026-12-21T17:43:40.262Z",
  "listings": [
   {
    "id": "d0qigl",
@@ -662,7 +662,7 @@
     }
    ],
    "firstSeen": "2026-11-26T06:44:05Z",
-   "lastSeen": "2026-12-20T17:48:37Z",
+   "lastSeen": "2026-12-21T17:43:40Z",
    "title": "Studio – Namur (La Plante)",
    "commune": "Namur",
    "postcode": "5000",
@@ -958,7 +958,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-21T06:50:27Z",
+   "lastSeen": "2026-12-21T17:43:40Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -1090,7 +1090,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-21T06:50:27Z",
+   "lastSeen": "2026-12-21T17:43:40Z",
    "title": "Appartement 3 chambres",
    "commune": "Sorée",
    "postcode": "5340",
