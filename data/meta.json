@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-25T17:43:06.346Z",
+ "lastRun": "2026-12-26T06:45:48.471Z",
  "added": 0,
  "priceDrops": 0,
  "total": 76,
@@ -24,12 +24,16 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Pages d'agences non lues : la lecture directe des sites (WebFetch) est refusée faute d'autorisation accordée en session non surveillée, et la recherche web ne renvoie que des portails (Immoweb, Trovit, Realo), pas les pages des agences",
-  "Cap Sud Namur : site de l'agence introuvable",
-  "ERA (Namur) : site de l'agence introuvable",
-  "ED Immo : site de l'agence introuvable",
-  "AD-Immo : site de l'agence introuvable",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) : pages relues via les liens de la recherche web quand ils existaient",
+  "Stag : Namur 159 000 € (vue Citadelle), Namur 119 000 € (studio), Namur 144 000 € (traversant) et Profondeville 149 000 € passés sous option",
+  "Abras : Namur 169 000 € (duplex) et Namur 128 000 € passés sous compromis",
+  "Easyhome : fiche « Jambes 60 m² » incohérente (le prix de 99 000 € concerne un bateau), non reprise",
+  "Meusardennes : annonces illisibles (JavaScript)",
+  "Latour & Petit : annonces illisibles (JavaScript)",
+  "Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "ISEO, Nam Property, HV Immobilier, Trevi, Century 21 : pages non lues (autorisation WebFetch non accordée)",
+  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence non cherché (lecture web limitée)",
+  "Agences : 21 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
