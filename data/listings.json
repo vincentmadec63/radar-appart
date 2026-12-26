@@ -1,5 +1,5 @@
 {
- "updatedAt": "2026-12-26T06:45:48.471Z",
+ "updatedAt": "2026-12-26T17:47:53.918Z",
  "listings": [
   {
    "id": "d0qigl",
@@ -958,7 +958,7 @@
     }
    ],
    "firstSeen": "2026-11-19T08:17:17Z",
-   "lastSeen": "2026-12-23T17:59:58.000Z",
+   "lastSeen": "2026-12-26T17:47:29Z",
    "title": "Appartement 1 chambre",
    "commune": "Namur",
    "postcode": "5000",
@@ -2548,7 +2548,7 @@
     }
    ],
    "firstSeen": "2026-10-25T17:43:10Z",
-   "lastSeen": "2026-12-26T06:45:48Z",
+   "lastSeen": "2026-12-26T17:47:29Z",
    "title": "Appartement 2 chambres – Namur",
    "commune": "Namur",
    "postcode": "5000",
