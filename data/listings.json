@@ -1,6 +1,39 @@
 {
- "updatedAt": "2026-12-28T17:43:27.167Z",
+ "updatedAt": "2026-12-29T06:43:41.607Z",
  "listings": [
+  {
+   "id": "xbxdz3",
+   "url": "https://www.immoweb.be/en/classified/apartment/for-sale/saint-servais/5002/21578112",
+   "source": "immoweb",
+   "sources": [
+    {
+     "name": "immoweb",
+     "url": "https://www.immoweb.be/en/classified/apartment/for-sale/saint-servais/5002/21578112"
+    }
+   ],
+   "price": null,
+   "priceHistory": [],
+   "firstSeen": "2026-12-29T06:43:41Z",
+   "lastSeen": "2026-12-29T06:43:41Z",
+   "title": "Appartement 1 chambre à Saint-Servais",
+   "commune": "Saint-Servais",
+   "postcode": "5002",
+   "surface": 60,
+   "bedrooms": 1,
+   "floor": 1,
+   "peb": null,
+   "exterieur": null,
+   "parking": null,
+   "ascenseur": null,
+   "cave": true,
+   "charges": null,
+   "photo": "https://media-resize.immowebstatic.be/classifieds/714afe55-687b-48e6-884e-3c248118e8fc/736x736/20abcac652d981203eae9f04f43302c3.jpg",
+   "agency": "Chris Home",
+   "publishedAt": null,
+   "extrait": "Faire offre à partir de 105 000 € (mention de l'annonce, prix non affiché).",
+   "sale": "vente",
+   "street": null
+  },
   {
    "id": "d0qigl",
    "url": "https://latouretpetit.be/nos-biens/immobilier-neuf/5000-namur-appartement-1-chambres/7966469",
@@ -1728,6 +1761,10 @@
     {
      "name": "weinvest",
      "url": "https://weinvest.be/fr-BE/property/for-sale/andenne/apartment/167045"
+    },
+    {
+     "name": "immoweb",
+     "url": "https://www.immoweb.be/en/classified/apartment/for-sale/andenne/5300/21715327"
     }
    ],
    "price": 229000,
@@ -1738,7 +1775,7 @@
     }
    ],
    "firstSeen": "2026-11-05T06:46:27Z",
-   "lastSeen": "2026-12-28T06:50:04Z",
+   "lastSeen": "2026-12-29T06:43:41Z",
    "title": "Appartement neuf 2 chambres avec terrasse",
    "commune": "Andenne",
    "postcode": "5300",

@@ -1,9 +1,10 @@
 {
- "lastRun": "2026-12-28T17:43:27.167Z",
- "added": 0,
+ "lastRun": "2026-12-29T06:43:41.607Z",
+ "added": 1,
  "priceDrops": 0,
- "total": 76,
+ "total": 77,
  "sources": {
+  "immoweb": 2,
   "latourpetit": 5,
   "marlair": 9,
   "abras": 4,
@@ -23,9 +24,9 @@
   "simmo": 4
  },
  "notes": [
-  "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) ; la recherche web ne renvoie que des portails, aucune page d'agence relue ce soir",
-  "Meusardennes, Nam Property, HV Immobilier, Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
+  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) ; la recherche web ne renvoie que des portails",
+  "Recherche web : 2 annonces Immoweb relues (Saint-Servais, Andenne) ; 4 autres fiches Immoweb refusées par le site",
   "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
   "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
  ],
