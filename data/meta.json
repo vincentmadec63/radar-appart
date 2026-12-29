@@ -1,6 +1,6 @@
 {
- "lastRun": "2026-12-29T06:43:41.607Z",
- "added": 1,
+ "lastRun": "2026-12-29T17:43:51.396Z",
+ "added": 0,
  "priceDrops": 0,
  "total": 77,
  "sources": {
@@ -25,8 +25,8 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) ; la recherche web ne renvoie que des portails",
-  "Recherche web : 2 annonces Immoweb relues (Saint-Servais, Andenne) ; 4 autres fiches Immoweb refusées par le site",
+  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) ; la recherche web ne renvoie que des fiches anciennes, vendues ou hors budget",
+  "Nam Property, rue Masuis Jambois (Jambes), 89 m² : vendu selon l'agence (bien non suivi)",
   "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
   "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
  ],
