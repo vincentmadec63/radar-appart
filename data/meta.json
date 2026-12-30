@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-29T17:43:51.396Z",
+ "lastRun": "2026-12-30T06:51:08.376Z",
  "added": 0,
  "priceDrops": 0,
  "total": 77,
@@ -25,10 +25,11 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
-  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) ; la recherche web ne renvoie que des fiches anciennes, vendues ou hors budget",
-  "Nam Property, rue Masuis Jambois (Jambes), 89 m² : vendu selon l'agence (bien non suivi)",
+  "S-Immo, Latour & Petit : page de liste non lue (lecture non autorisée en session non surveillée)",
+  "Meusardennes, Nam Property, HV Immobilier, Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript), non relues",
   "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Easyhome, Jambes, 99 000 € : annonce « appartement 60 m² » qui décrit en fait un bateau, marquée vendue ; non retenue",
+  "Agences : 26 annonce(s) retenue(s) sur 10 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
