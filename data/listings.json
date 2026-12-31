@@ -1,6 +1,44 @@
 {
- "updatedAt": "2026-12-31T06:46:10.265Z",
+ "updatedAt": "2026-12-31T17:50:04.059Z",
  "listings": [
+  {
+   "id": "1h61m9b",
+   "url": "https://www.century21.be/fr/properiete/a-vendre/appartement/jambes/kb73GZ8BXl5ra4ZxMywM",
+   "source": "century21",
+   "sources": [
+    {
+     "name": "century21",
+     "url": "https://www.century21.be/fr/properiete/a-vendre/appartement/jambes/kb73GZ8BXl5ra4ZxMywM"
+    }
+   ],
+   "price": 199000,
+   "priceHistory": [
+    {
+     "d": "2026-12-31T17:50:03Z",
+     "p": 199000
+    }
+   ],
+   "firstSeen": "2026-12-31T17:50:03Z",
+   "lastSeen": "2026-12-31T17:50:03Z",
+   "title": "Appartement 2 chambres avec deux balcons",
+   "commune": "Jambes",
+   "postcode": "5100",
+   "surface": 85,
+   "bedrooms": 2,
+   "floor": 5,
+   "peb": "B",
+   "exterieur": true,
+   "parking": false,
+   "ascenseur": null,
+   "cave": true,
+   "charges": null,
+   "photo": "https://images.century21.be/eyJrZXkiOiJwcm9wZXJ0eS1hc3NldHMva2I3M0daOEJYbDVyYTRaeE15d00vNjdiNTkxMmQtMzBiMi00MDE3LThkODktZjExOTFlMDJiMTZjLTAuanBnIiwiZWRpdHMiOnsianBlZyI6eyJxdWFsaXR5Ijo3NX0sInJvdGF0ZSI6bnVsbCwicmVzaXplIjp7IndpdGhvdXRFbmxhcmdlbWVudCI6dHJ1ZSwid2lkdGgiOjkwMCwiaGVpZ2h0Ijo2MDB9fSwibGFzdE1vZGlmaWVkRGF0ZSI6IjIwMjYtMTItMDlUMTI6Mjg6MTAuNjIzIn0=",
+   "agency": "Century 21",
+   "publishedAt": null,
+   "extrait": "Appartement de deux chambres au 5e étage à Jambes, avec vue sur la Meuse et la Citadelle de Namur.",
+   "sale": "vente",
+   "street": "Avenue du Prince de Liège 159"
+  },
   {
    "id": "xbxdz3",
    "url": "https://www.immoweb.be/en/classified/apartment/for-sale/saint-servais/5002/21578112",
@@ -1482,7 +1520,7 @@
     }
    ],
    "firstSeen": "2026-11-09T17:44:03.730Z",
-   "lastSeen": "2026-12-30T17:45:33.035Z",
+   "lastSeen": "2026-12-31T17:50:03Z",
    "title": "Appartement 1 chambre, Ohey",
    "commune": "Ohey",
    "postcode": "5350",
