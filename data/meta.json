@@ -1,5 +1,5 @@
 {
- "lastRun": "2026-12-30T17:50:56.520Z",
+ "lastRun": "2026-12-31T06:46:10.265Z",
  "added": 0,
  "priceDrops": 0,
  "total": 77,
@@ -25,11 +25,19 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
-  "Plusieurs pages d'agences ne sont lisibles qu'après une recherche web (lecture directe non autorisée en session non surveillée) : S-Immo, Latour & Petit, Nam Property non relus",
-  "Meusardennes, Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript), non relues",
-  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
-  "Sous option ou compromis selon l'agence : Stag Jambes 159 000 €, Namur 119 000 €, Namur 144 000 €, Profondeville 149 000 € ; Abras Namur 169 000 € (duplex) et Namur 128 000 €",
-  "Agences : 23 annonce(s) retenue(s) sur 11 sites lus"
+  "Lecture directe des pages d'agences refusée en session non surveillée : pages relues via recherche web (certaines en copie de la veille)",
+  "Meusardennes, Trevi Namur, Century 21, Express-Immo Prestige : annonces illisibles (JavaScript)",
+  "Latour & Petit, Gilmont Immobilier : page de liste non relue (introuvable via recherche)",
+  "Cap Sud Namur : site de l'agence introuvable",
+  "ERA (Namur) : site de l'agence introuvable",
+  "ED Immo : site de l'agence introuvable",
+  "AD-Immo : site de l'agence introuvable",
+  "Namur, 169 000 € (Abras, duplex 90 m²) : sous compromis selon l'agence",
+  "Namur, 119 000 € (Innov'Expert, studio 29 m²) : vendu selon l'agence",
+  "Jambes, 144 000 € et Jambes, 159 000 € (Stag) : sous option selon l'agence",
+  "Easyhome Jambes 99 000 € (Rue des Peupliers) : fiche marquée vendue, écartée",
+  "We Invest Namur, Quai de l’Écluse 7, 84 m², 199 000 € : fusionné par erreur avec la fiche Innov’Expert Place Léopold (82 m², 199 000 €) — deux biens distincts, à vérifier",
+  "Agences : 8 annonce(s) retenue(s) sur 13 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
