@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-02T06:43:13.475Z",
+ "lastRun": "2027-01-02T17:45:12.822Z",
  "added": 0,
  "priceDrops": 0,
  "total": 78,
@@ -25,11 +25,14 @@
  },
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
-  "Lecture des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) : aucune agence relue",
-  "Meusardennes, Nam Property, HV Immobilier, Trevi Namur, Century 21 : annonces chargées en JavaScript, non lues",
-  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
+  "Lecture directe des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) : Stag, Easyhome, Innov’Expert et Pierre Marlair relus via des liens trouvés par recherche ; les 14 autres sites non relus",
+  "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable (non recherché cette relève)",
+  "Jambes, 145 000 € (Marlair, appartement 1 ch.) : vendu selon l'agence",
+  "Namur, 115 000 € (Marlair, studio avec parking en option) : vendu selon l'agence",
+  "Stag : Jambes/Namur 159 000 € (1 ch. vue Citadelle), Namur 119 000 € (studio), Namur 144 000 € (1 ch. traversant), Profondeville 149 000 € (4 ch.) désormais sous option",
+  "Easyhome Jambes 99 000 € « appartement » 60 m² : en fait un bateau, vendu — non retenu",
   "We Invest Namur, Quai de l’Écluse 7, 84 m², 199 000 € : fusionné par erreur avec la fiche Innov’Expert Place Léopold (82 m², 199 000 €) — deux biens distincts, à vérifier",
-  "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
+  "Agences : 0 annonce(s) retenue(s) sur 4 sites lus"
  ],
  "schedule": "Relève vers 7 h 40 et 18 h 40"
 }
