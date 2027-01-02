@@ -1,5 +1,5 @@
 {
- "lastRun": "2027-01-01T17:43:07.180Z",
+ "lastRun": "2027-01-02T06:43:13.475Z",
  "added": 0,
  "priceDrops": 0,
  "total": 78,
@@ -26,6 +26,7 @@
  "notes": [
   "Aucune nouvelle alerte portail reçue sur 10 jours : vérifier que les alertes Immoweb, Zimmo et Immovlan sont bien créées vers vincentmadec63+appart@gmail.com",
   "Lecture des pages d'agences refusée (autorisation WebFetch non accordée en session non surveillée) : aucune agence relue",
+  "Meusardennes, Nam Property, HV Immobilier, Trevi Namur, Century 21 : annonces chargées en JavaScript, non lues",
   "Cap Sud Namur, ERA (Namur), ED Immo, AD-Immo : site de l'agence introuvable",
   "We Invest Namur, Quai de l’Écluse 7, 84 m², 199 000 € : fusionné par erreur avec la fiche Innov’Expert Place Léopold (82 m², 199 000 €) — deux biens distincts, à vérifier",
   "Agences : 0 annonce(s) retenue(s) sur 0 sites lus"
